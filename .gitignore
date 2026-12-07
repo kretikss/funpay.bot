@@ -1,9 +1,0 @@
-# Личные данные и ключи - НЕ ПУБЛИКОВАТЬ
-config.json
-state.json
-timers.json
-
-# Python
-__pycache__/
-*.pyc
-.venv/
